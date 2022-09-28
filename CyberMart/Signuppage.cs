@@ -1,21 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using OpenQA.Selenium.Chrome;
-using OpenQA.Selenium.Interactions;
-using OpenQA.Selenium;
-using System;
+﻿using OpenQA.Selenium;
 
-namespace CyberMart {
+namespace CyberMart
+{
 
-    public class SignupPage
+    public class SignupPage : GeneralClass 
 
 
     {
-        IWebDriver driver;
-
+        By myAccountt = By.XPath("//span[text()='Your account']");
         By start = By.XPath("(//a[text()='Start Here.'])[1]");
         By fname = By.Id("firstname");
         By lname = By.Id("lastname");
@@ -26,54 +18,27 @@ namespace CyberMart {
         By remchk = By.XPath("(//span[contains(text(),'Remember Me')])[1]");
         By create = By.XPath("(//span[text()='Create an Account'])[1]");
 
+
         public SignupPage(IWebDriver d)
         {
             driver = d;
         }
 
-        public void Signup(string fnamee, string lnamee,string chkbb1,string emailll,string passs,string passs1,string remchkk )
+        public void SignupMethod(string fnamee, string lnamee, string emailll, string passs, string passs1)
         {
-            driver.FindElement(start).Click();
-            driver.FindElement(fname).SendKeys(fnamee);
-            driver.FindElement(lname).SendKeys(lnamee);
-            driver.FindElement(chkb1).Click();
-            driver.FindElement(emaill).SendKeys(emailll);
-            driver.FindElement(pass).SendKeys(passs);
-            driver.FindElement(pass1).SendKeys(passs1);
-            remeber();
-          
-            driver.FindElement(create).Click();
+            IWebElement click = driver.FindElement(myAccountt);
+            click.Click();
+            findElement(start).Click();
+            findElement(fname).SendKeys(fnamee);
+            findElement(lname).SendKeys(lnamee);
+            findElement(chkb1).Click();
+            findElement(emaill).SendKeys(emailll);
+            findElement(pass).SendKeys(passs);
+            findElement(pass1).SendKeys(passs1);
+            CheckButton(remchk);
+
+            findElement(create).Click();
         }
-
-        public void remeber()
-        {
-            if (!driver.FindElement(remchk).Selected)
-            {
-                driver.FindElement(remchk).Click();
-            }
-        }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

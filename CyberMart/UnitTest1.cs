@@ -23,37 +23,23 @@ namespace CyberMart
 
             driver.Manage().Window.Maximize();
             SigninPage obj = new SigninPage(driver);
+           
+            // SignupPage obj1 = new SignupPage(driver);
 
-            SignupPage obj1 = new SignupPage(driver);
-
-            obj1.Signup("Ahmad", "Raza", "sgsgs", "ahmadraza11m18@gmail.com", "Cybermart123@", "Cybermart123@", "sasd");
-
-
-
+            //  obj1.Signup("Ahmad", "Raza", "sgsgs", "ahmadraza11m18@gmail.com", "Cybermart123@", "Cybermart123@", "sasd");
         }
-        [TestMethod]
+
+
+            //}
+            [TestMethod]
         public void LoginPage()
         {
-
-
-
-            
-
             IWebDriver driver = new ChromeDriver();
-
             driver.Navigate().GoToUrl("https://cybermart.pk/");
-
             driver.Manage().Window.Maximize();
             SigninPage obj = new SigninPage(driver);
+            obj.Main( "asdf@gmail.com", "asdfasdf");
 
-            obj.signin("ahmadraza11m18@gmail.com", "Cybermart123@");
-
-      
-
-          
-      
-        
-        
 
 
         }

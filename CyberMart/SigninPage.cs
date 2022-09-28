@@ -6,16 +6,16 @@ using System.Threading.Tasks;
 using OpenQA.Selenium.Chrome;
 using OpenQA.Selenium.Interactions;
 using OpenQA.Selenium;
-using System;
+using System.Threading;
 
 namespace CyberMart
 {
-    public class SigninPage
+    public class SigninPage : GeneralClass
 
 
 
     {
-        IWebDriver driver;
+       
 
         By myAccount = By.XPath("//span[text()='Your account']");
         By emaill = By.Id("email");
@@ -26,13 +26,44 @@ namespace CyberMart
         {
             driver = d;
         }
-        public void signin(string email, string password)
+        public void ClickLink()
         {
-            driver.FindElement(myAccount).Click();
-            driver.FindElement(emaill);
-            driver.FindElement(pass);
-            driver.FindElement(btn).Click();
+            IWebElement click = driver.FindElement(myAccount);
+        
+            click.Click();
+
         }
+        public void email(string mail)
+        {
+            type(emaill, mail);
+
+        }
+        public void paswd(string pwd)
+        {
+            type(pass, pwd);
+
+        }
+
+        public void button()
+        {
+          driver.FindElement(btn).Click();
+        }
+        public void Main(string mail, string pwd)
+        {
+          
+            
+           
+            email(mail);
+            paswd(pwd);
+            button();
+        }
+
+
+
+
+
+
+
 
     }
 
