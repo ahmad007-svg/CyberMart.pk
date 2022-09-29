@@ -6,7 +6,6 @@ using System.Threading.Tasks;
 using OpenQA.Selenium.Chrome;
 using OpenQA.Selenium.Interactions;
 using OpenQA.Selenium;
-using System;
 using System.Threading;
 
 namespace CyberMart
