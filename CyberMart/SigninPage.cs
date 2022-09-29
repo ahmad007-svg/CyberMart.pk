@@ -7,6 +7,7 @@ using OpenQA.Selenium.Chrome;
 using OpenQA.Selenium.Interactions;
 using OpenQA.Selenium;
 using System.Threading;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace CyberMart
 {
@@ -50,18 +51,41 @@ namespace CyberMart
         }
         public void Main(string mail, string pwd)
         {
-          
-            
-           
+
+
+            ClickLink();
             email(mail);
             paswd(pwd);
             button();
+            string text;
+            try
+            {
+                text = driver.FindElement(By.XPath("//*[@id='utilities-main']/div[1]/div[2]/div/p[1]/a")).GetAttribute("text");
+            }
+            catch
+            {
+                try
+                {
+                    text = driver.FindElement(By.XPath("//*[@id='utilities-main']/div[1]/div[2]/div/p[1]/a")).GetAttribute("value");
+                }
+                catch
+                {
+                    text = driver.FindElement(By.XPath("//*[@id='utilities-main']/div[1]/div[2]/div/p[1]/a")).GetAttribute("innerHTML");
+                }
+            }
+
+
+            string expt_ret = text;
+            Assert.AreEqual(expt_ret,"Hi ahmad");
+
+
+
         }
 
 
 
 
-
+        //changes
 
 
 

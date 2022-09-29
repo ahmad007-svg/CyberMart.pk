@@ -10,21 +10,43 @@ using System.Threading.Tasks;
 namespace CyberMart
 {
     [TestClass]
-    public class TestClass 
+    public class TestClass
     {
+        public TestContext instance;
+        public TestContext TestContext
+        {
+            set { instance = value; }
+            get { return instance; }
+        }
 
-           [TestMethod]
 
-           public void login_ValidCreden()
-           {
-               IWebDriver driver = new ChromeDriver();
 
-               driver.Url = "https://cybermart.pk/";
-               driver.Manage().Window.Maximize();
-               SigninPage obj = new SigninPage(driver);
-               obj.Main("ahmadraza11m18@gmail.com", "Cybermart123@");
+        [TestMethod]
 
-           }
+        [DataSource("Microsoft.VisualStudio.TestTools.DataSource.XML", "data.xml", "LoginWithValidUserValidPassword", DataAccessMethod.Sequential)]
+        public void login_ValidCreden()
+        {
+            IWebDriver driver = new ChromeDriver();
+            string url = TestContext.DataRow["url"].ToString();
+
+            string email = TestContext.DataRow["username"].ToString();
+
+            string passwd = TestContext.DataRow["password"].ToString();
+
+            //string locator = TestContext.DataRow["locator"].ToString();
+
+            //string welcomeMessage = TestContext.DataRow["message"].ToString();
+
+            // driver.Url = url;
+            driver.Navigate().GoToUrl("https://cybermart.pk/");
+            // driver.Url = "https://cybermart.pk/";
+            driver.Manage().Window.Maximize();
+            SigninPage obj = new SigninPage(driver);
+            obj.Main(email, passwd);
+
+            //obj.Main("ahmadraza11m18@gmail.com", "Cybermart123@");
+
+        }
         [TestMethod]
         public void SignupForm()
         {
@@ -38,7 +60,7 @@ namespace CyberMart
             SignupPage obj1 = new SignupPage(driver);
 
 
-            obj1.SignupMethod("Ahmad","Raza", "ahmadraza11m18@gmail.com", "Cybermart123@", "Cybermart123@");
+            obj1.SignupMethod("Ahmad", "Raza", "ahmadraza11m18@gmail.com", "Cybermart123@", "Cybermart123@");
         }
 
 
