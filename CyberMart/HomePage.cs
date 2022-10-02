@@ -12,9 +12,11 @@ namespace CyberMart
 {
     public  class HomePage :GeneralClass
     {
-        
-        By search = By.Id("search");
 
+        By category = By.XPath("(//a[contains(text(),'Perfumes')])[1]");
+
+        By search = By.Id("search");
+        
 
 
 
@@ -23,7 +25,9 @@ namespace CyberMart
 
 
         public void Search()
+
         {
+
             Clickable(search);     // Search
 
         }

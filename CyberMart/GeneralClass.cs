@@ -7,6 +7,8 @@ using OpenQA.Selenium.Chrome;
 using OpenQA.Selenium.Interactions;
 using OpenQA.Selenium;
 using System.Threading;
+using OpenQA.Selenium.Firefox;
+using OpenQA.Selenium.Edge;
 
 namespace CyberMart
 {
@@ -42,6 +44,35 @@ namespace CyberMart
         {
             IWebElement element = driver.FindElement(findElement);
             element.Click();
+     
+        }
+
+     
+        public static IWebDriver SetDriver(string browser, string url)
+        {
+
+            if (browser == "Chrome")
+            {
+
+                driver = new ChromeDriver();
+
+
+            }
+            else if (browser == "Firefox")
+            {
+
+                driver = new FirefoxDriver();
+
+            }
+            else if (browser == "Edge")
+            {
+
+                driver = new EdgeDriver();
+
+            }
+            driver.Manage().Window.Maximize();
+            driver.Navigate().GoToUrl(url);
+            return driver;
         }
     }
 

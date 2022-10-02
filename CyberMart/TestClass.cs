@@ -63,7 +63,23 @@ namespace CyberMart
             obj1.SignupMethod("Ahmad", "Raza", "ahmadraza11m18@gmail.com", "Cybermart123@", "Cybermart123@");
         }
 
+        [TestMethod]
+       public static void Contact()
+        {
+            IWebDriver driver = new ChromeDriver();
 
+            driver.Navigate().GoToUrl("https://cybermart.pk/");
+
+            driver.Manage().Window.Maximize();
+
+
+
+            Contact_Us obj2 = new Contact_Us();
+
+            obj2.Contct("Ahmad Raza", "ahmadjee3354@gmail.com", "03006457890", "Hi CybertMart Team ");
+            
+
+        }
 
     }
 
