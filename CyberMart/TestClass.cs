@@ -23,13 +23,13 @@ namespace CyberMart
 
         [TestMethod]
 
-        [DataSource("Microsoft.VisualStudio.TestTools.DataSource.XML", "data.xml", "LoginWithValidUserValidPassword", DataAccessMethod.Sequential)]
+        [DataSource("Microsoft.VisualStudio.TestTools.DataSource.XML", "data.xml", "Login", DataAccessMethod.Sequential)]
         public void login_ValidCreden()
         {
             IWebDriver driver = new ChromeDriver();
             string url = TestContext.DataRow["url"].ToString();
 
-            string email = TestContext.DataRow["username"].ToString();
+            string emaill = TestContext.DataRow["email"].ToString();
 
             string passwd = TestContext.DataRow["password"].ToString();
 
@@ -42,7 +42,7 @@ namespace CyberMart
             // driver.Url = "https://cybermart.pk/";
             driver.Manage().Window.Maximize();
             SigninPage obj = new SigninPage(driver);
-            obj.Main(email, passwd);
+            obj.Main(emaill, passwd);
 
             //obj.Main("ahmadraza11m18@gmail.com", "Cybermart123@");
 
@@ -84,8 +84,9 @@ namespace CyberMart
            
 
         }
+
     }
 
 }
 
-//Chnages in Contact US 
+//Chnages in Contact US and Data Source 

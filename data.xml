@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Automation>
+
+	<Execution>
+
+		<Login>
+
+			<url>https://cybermart.pk/</url>
+
+			<email>ahmadraza11m18@gmail.com</email>
+
+			<password>Cybermart123@</password>
+
+		</Login>
+
+	</Execution>
+
+</Automation>
