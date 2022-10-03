@@ -9,6 +9,7 @@ using OpenQA.Selenium;
 using System.Threading;
 using OpenQA.Selenium.Firefox;
 using OpenQA.Selenium.Edge;
+using OpenQA.Selenium.Support.UI;
 
 namespace CyberMart
 {
@@ -79,8 +80,17 @@ namespace CyberMart
      
         }
 
+        public void Dropdown(By by, string value )
+        {
+            IWebElement drpdown = driver.FindElement(by);
+
+            SelectElement Dropdon =new SelectElement(drpdown);
+
+            Dropdon.SelectByValue(value);
+            
+        }
      
-       
+       // Dropdown for Search
     }
 
 }

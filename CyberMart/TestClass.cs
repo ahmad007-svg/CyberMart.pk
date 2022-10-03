@@ -73,7 +73,16 @@ namespace CyberMart
             
 
         }
+        [TestMethod]
+        public void Searchh()
+        {
+            string url = "https://cybermart.pk/";
+            GeneralClass obj = new GeneralClass("Chrome", url);
 
+            HomePage obj3 = new HomePage();
+            obj3.Search("perfume");
+
+        }
     }
 
 }
