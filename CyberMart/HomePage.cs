@@ -17,7 +17,10 @@ namespace CyberMart
         By ser = By.XPath("//input[@id='search']");
         
         By search = By.XPath("//button[@title='Search']");
-        
+
+        By vall = By.Id("sorter");
+
+        By perfum = By.XPath("//a[text()='Calvin Klein Euphoria Men Edt 100Ml']");
 
 
 
@@ -35,6 +38,14 @@ namespace CyberMart
 
 
             Clickable(search);     // Search
+
+            Dropdown(vall,"price");
+
+
+            wait();
+
+
+            Clickable(perfum);
 
         }
 

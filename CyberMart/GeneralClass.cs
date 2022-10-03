@@ -13,9 +13,9 @@ using OpenQA.Selenium.Support.UI;
 
 namespace CyberMart
 {
-   public class GeneralClass
+    public class GeneralClass
     {
-       public static IWebDriver driver;
+        public static IWebDriver driver;
 
         public GeneralClass()
         {
@@ -48,19 +48,19 @@ namespace CyberMart
             driver.Navigate().GoToUrl(url);
         }
 
-       public  IWebElement findElement(By locator)
+        public IWebElement findElement(By locator)
         {
             return driver.FindElement(locator);
         }
-       public  void type(By locator, String text)
+        public void type(By locator, String text)
         {
             IWebElement element = findElement(locator);
             //element.Clear();
-            
+
             element.SendKeys(text);
-    
-        
-        
+
+
+
         }
 
 
@@ -77,20 +77,29 @@ namespace CyberMart
         {
             IWebElement element = driver.FindElement(findElement);
             element.Click();
-     
+
         }
 
-        public void Dropdown(By by, string value )
+        public void Dropdown(By by, string value)
         {
             IWebElement drpdown = driver.FindElement(by);
 
-            SelectElement Dropdon =new SelectElement(drpdown);
+            SelectElement Dropdon = new SelectElement(drpdown);
 
             Dropdon.SelectByValue(value);
-            
+
         }
-     
-       // Dropdown for Search
+
+
+        // Dropdown for Search
+
+        public static void wait()
+        {
+
+            driver.Manage().Timeouts().ImplicitWait = TimeSpan.FromSeconds(30);
+        }
     }
+
+
 
 }
