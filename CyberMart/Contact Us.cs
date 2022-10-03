@@ -27,7 +27,7 @@ namespace CyberMart
 
         By phone = By.Id("telephone");
 
-        By cmnt = By.Id(" comment");
+        By cmnt = By.Id("comment");
 
         By butn = By.XPath("//span[text()='Submit']");
 

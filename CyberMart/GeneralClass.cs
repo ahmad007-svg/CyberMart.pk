@@ -15,6 +15,38 @@ namespace CyberMart
    public class GeneralClass
     {
        public static IWebDriver driver;
+
+        public GeneralClass()
+        {
+
+        }
+
+        public GeneralClass(string browser, string url)
+        {
+
+            if (browser == "Chrome")
+            {
+
+                driver = new ChromeDriver();
+
+
+            }
+            else if (browser == "Firefox")
+            {
+
+                driver = new FirefoxDriver();
+
+            }
+            else if (browser == "Edge")
+            {
+
+                driver = new EdgeDriver();
+
+            }
+            driver.Manage().Window.Maximize();
+            driver.Navigate().GoToUrl(url);
+        }
+
        public  IWebElement findElement(By locator)
         {
             return driver.FindElement(locator);
@@ -48,32 +80,7 @@ namespace CyberMart
         }
 
      
-        public static IWebDriver SetDriver(string browser, string url)
-        {
-
-            if (browser == "Chrome")
-            {
-
-                driver = new ChromeDriver();
-
-
-            }
-            else if (browser == "Firefox")
-            {
-
-                driver = new FirefoxDriver();
-
-            }
-            else if (browser == "Edge")
-            {
-
-                driver = new EdgeDriver();
-
-            }
-            driver.Manage().Window.Maximize();
-            driver.Navigate().GoToUrl(url);
-            return driver;
-        }
+       
     }
 
 }

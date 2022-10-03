@@ -64,18 +64,11 @@ namespace CyberMart
         }
 
         [TestMethod]
-       public static void Contact()
+       public void Contact()
         {
-            IWebDriver driver = new ChromeDriver();
-
-            driver.Navigate().GoToUrl("https://cybermart.pk/");
-
-            driver.Manage().Window.Maximize();
-
-
-
-            Contact_Us obj2 = new Contact_Us();
-
+            string url = "https://cybermart.pk/";
+            GeneralClass obj = new GeneralClass("Chrome", url);
+           Contact_Us obj2 = new Contact_Us();          
             obj2.Contct("Ahmad Raza", "ahmadjee3354@gmail.com", "03006457890", "Hi CybertMart Team ");
             
 
@@ -85,4 +78,4 @@ namespace CyberMart
 
 }
 
-//Chnages
+//Chnages in Contact US 
