@@ -47,6 +47,28 @@ namespace CyberMart
             //obj.Main("ahmadraza11m18@gmail.com", "Cybermart123@");
 
         }
+
+        [TestMethod]
+        [DataSource("Microsoft.VisualStudio.TestTools.DataSource.CSV", "data#.csv", "data.csv", DataAccessMethod.Sequential)]
+        public void login_ValidCredent()
+        {
+            IWebDriver driver = new ChromeDriver();
+            string url = TestContext.DataRow["url"].ToString();
+
+            string emaill = TestContext.DataRow["email"].ToString();
+
+            string passwdd = TestContext.DataRow["passwd"].ToString();
+
+
+            driver.Navigate().GoToUrl("https://cybermart.pk/");
+
+            driver.Manage().Window.Maximize();
+            SigninPage obj = new SigninPage(driver);
+            obj.Main(emaill, passwdd);
+
+        }
+
+
         [TestMethod]
         public void SignupForm()
         {
@@ -84,9 +106,15 @@ namespace CyberMart
            
 
         }
+        [TestMethod]
+        public void Cart()
+        {
+
+
+        }
 
     }
 
 }
 
-//Chnages in Contact US and Data Source 
+//Chnages in Contact US and Data Source Files 

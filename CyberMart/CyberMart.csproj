@@ -63,6 +63,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CartPage.cs" />
     <Compile Include="Contact Us.cs" />
     <Compile Include="HomePage.cs" />
     <Compile Include="TestClass.cs" />
