@@ -1,0 +1,5 @@
+2022-10-04 15:20:12,863 [12] INFO CyberMart.Program - URL opened
+2022-10-04 15:54:22,285 [12] INFO CyberMart.Program - open the url 
+2022-10-04 15:54:27,787 [12] INFO CyberMart.Program - the open url is https://cybermart.pk/
+2022-10-04 15:54:28,825 [12] INFO CyberMart.Program - click the my account button
+2022-10-04 15:54:29,208 [12] INFO CyberMart.Program - the clike link isBy.XPath: //span[text()='Your account']

@@ -73,9 +73,9 @@ namespace CyberMart
         public void SignupForm()
         {
             IWebDriver driver = new ChromeDriver();
-
+            Program.log.Info("open the url ");
             driver.Navigate().GoToUrl("https://cybermart.pk/");
-
+            Program.log.Info("the open url is https://cybermart.pk/");
             driver.Manage().Window.Maximize();
 
 
@@ -86,16 +86,17 @@ namespace CyberMart
         }
 
         [TestMethod]
-       public void Contact()
+        public void Contact()
         {
             string url = "https://cybermart.pk/";
             GeneralClass obj = new GeneralClass("Chrome", url);
-           Contact_Us obj2 = new Contact_Us();          
+            Contact_Us obj2 = new Contact_Us();
             obj2.Contct("Ahmad Raza", "ahmadjee3354@gmail.com", "03006457890", "Hi CybertMart Team ");
-            
+
 
         }
         [TestMethod]
+
         public void Searchh()
         {
             string url = "https://cybermart.pk/";
@@ -103,7 +104,7 @@ namespace CyberMart
 
             HomePage obj3 = new HomePage();
             obj3.Search("perfume");
-           
+
 
         }
         [TestMethod]

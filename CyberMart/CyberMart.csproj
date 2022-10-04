@@ -66,14 +66,15 @@
     <Compile Include="CartPage.cs" />
     <Compile Include="Contact Us.cs" />
     <Compile Include="HomePage.cs" />
+    <Compile Include="log4net.cs" />
     <Compile Include="TestClass.cs" />
     <Compile Include="GeneralClass.cs" />
     <Compile Include="SigninPage.cs" />
     <Compile Include="Signuppage.cs" />
-    <Compile Include="UnitTest1.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="App.config" />
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>

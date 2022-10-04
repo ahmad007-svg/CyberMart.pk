@@ -16,8 +16,7 @@ namespace CyberMart
 
 
     {
-       
-
+      
         By myAccount = By.XPath("//span[text()='Your account']");
         By emaill = By.Id("email");
         By pass = By.Id("pass");
@@ -78,6 +77,8 @@ namespace CyberMart
             string expt_ret = text;
             Assert.AreEqual(expt_ret,"Hi ahmad");
 
+            Program.log.Info("URL opened");
+           // Program.log.InfoFormat("URL opened");
 
 
         }

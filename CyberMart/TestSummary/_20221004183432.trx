@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="c705f305-b857-46c6-bbef-58b6467092f8" name="razaaahm@CRLHV-PRET2 2022-10-04 18:35:02" runUser="CONTOURSOFTWARE\razaaahm" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2022-10-04T18:35:02.8560665+05:00" queuing="2022-10-04T18:35:02.8560665+05:00" start="2022-10-04T18:34:38.1299752+05:00" finish="2022-10-04T18:36:16.0742530+05:00" />
+  <TestSettings name="default" id="29605f0b-28e8-403d-8014-12647a489cbf">
+    <Deployment runDeploymentRoot="razaaahm_CRLHV-PRET2_2022-10-04_18_35_02" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="badf60aa-0a67-4267-98f4-f34f2f65ea7b" testId="68657ab4-6f2c-4fe3-b3de-a8dca129a8f1" testName="login_ValidCredent (Data Row 0)" computerName="CRLHV-PRET2" duration="00:00:14.4228611" startTime="2022-10-04T18:35:02.7660619+05:00" endTime="2022-10-04T18:35:17.8897033+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="badf60aa-0a67-4267-98f4-f34f2f65ea7b" />
+    <UnitTestResult executionId="a211d1bd-7deb-4cf5-aa52-982641efacf1" testId="2983da59-25cc-4959-9cd5-b78eba57c267" testName="login_ValidCreden (Data Row 0)" computerName="CRLHV-PRET2" duration="00:00:17.6886463" startTime="2022-10-04T18:34:43.5634607+05:00" endTime="2022-10-04T18:35:02.7180675+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a211d1bd-7deb-4cf5-aa52-982641efacf1" />
+    <UnitTestResult executionId="6d9b37e7-fa9c-437a-b34b-a49fe6e5b7ee" testId="042c06bb-0020-4e7c-9814-bb488a9ee772" testName="Cart" computerName="CRLHV-PRET2" duration="00:00:00.0001167" startTime="2022-10-04T18:36:15.7282547+05:00" endTime="2022-10-04T18:36:15.7302540+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6d9b37e7-fa9c-437a-b34b-a49fe6e5b7ee" />
+    <UnitTestResult executionId="fa0cb860-4025-4a12-bd34-35fbdba4f1e1" testId="7d6607d2-7388-4968-a489-8f13be8ce7a8" testName="Searchh" computerName="CRLHV-PRET2" duration="00:00:18.2610719" startTime="2022-10-04T18:35:57.4632034+05:00" endTime="2022-10-04T18:36:15.7242542+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fa0cb860-4025-4a12-bd34-35fbdba4f1e1" />
+    <UnitTestResult executionId="61e0ac7a-bedb-43bf-9bef-da963579b295" testId="e7eced97-b74e-48d5-a477-5828a3ea8e77" testName="Contact" computerName="CRLHV-PRET2" duration="00:00:18.9958969" startTime="2022-10-04T18:35:38.4651519+05:00" endTime="2022-10-04T18:35:57.4622029+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="61e0ac7a-bedb-43bf-9bef-da963579b295" />
+    <UnitTestResult executionId="afd1930e-595e-4343-81ef-6d0fa82363b9" testId="68c9a03f-4267-4f54-8a3b-72977d8dde13" testName="SignupForm" computerName="CRLHV-PRET2" duration="00:00:20.5721270" startTime="2022-10-04T18:35:17.8905679+05:00" endTime="2022-10-04T18:35:38.4641507+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="afd1930e-595e-4343-81ef-6d0fa82363b9" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="login_ValidCredent (Data Row 0)" storage="c:\users\razaaahm\desktop\project_qa\cybermart\bin\debug\cybermart.dll" id="68657ab4-6f2c-4fe3-b3de-a8dca129a8f1">
+      <Execution id="badf60aa-0a67-4267-98f4-f34f2f65ea7b" />
+      <TestMethod codeBase="C:\Users\razaaahm\Desktop\project_qa\CyberMart\bin\Debug\CyberMart.dll" adapterTypeName="executor://mstestadapter/v2" className="CyberMart.TestClass" name="login_ValidCredent" />
+    </UnitTest>
+    <UnitTest name="SignupForm" storage="c:\users\razaaahm\desktop\project_qa\cybermart\bin\debug\cybermart.dll" id="68c9a03f-4267-4f54-8a3b-72977d8dde13">
+      <Execution id="afd1930e-595e-4343-81ef-6d0fa82363b9" />
+      <TestMethod codeBase="C:\Users\razaaahm\Desktop\project_qa\CyberMart\bin\Debug\CyberMart.dll" adapterTypeName="executor://mstestadapter/v2" className="CyberMart.TestClass" name="SignupForm" />
+    </UnitTest>
+    <UnitTest name="Searchh" storage="c:\users\razaaahm\desktop\project_qa\cybermart\bin\debug\cybermart.dll" id="7d6607d2-7388-4968-a489-8f13be8ce7a8">
+      <Execution id="fa0cb860-4025-4a12-bd34-35fbdba4f1e1" />
+      <TestMethod codeBase="C:\Users\razaaahm\Desktop\project_qa\CyberMart\bin\Debug\CyberMart.dll" adapterTypeName="executor://mstestadapter/v2" className="CyberMart.TestClass" name="Searchh" />
+    </UnitTest>
+    <UnitTest name="Cart" storage="c:\users\razaaahm\desktop\project_qa\cybermart\bin\debug\cybermart.dll" id="042c06bb-0020-4e7c-9814-bb488a9ee772">
+      <Execution id="6d9b37e7-fa9c-437a-b34b-a49fe6e5b7ee" />
+      <TestMethod codeBase="C:\Users\razaaahm\Desktop\project_qa\CyberMart\bin\Debug\CyberMart.dll" adapterTypeName="executor://mstestadapter/v2" className="CyberMart.TestClass" name="Cart" />
+    </UnitTest>
+    <UnitTest name="login_ValidCreden (Data Row 0)" storage="c:\users\razaaahm\desktop\project_qa\cybermart\bin\debug\cybermart.dll" id="2983da59-25cc-4959-9cd5-b78eba57c267">
+      <Execution id="a211d1bd-7deb-4cf5-aa52-982641efacf1" />
+      <TestMethod codeBase="C:\Users\razaaahm\Desktop\project_qa\CyberMart\bin\Debug\CyberMart.dll" adapterTypeName="executor://mstestadapter/v2" className="CyberMart.TestClass" name="login_ValidCreden" />
+    </UnitTest>
+    <UnitTest name="Contact" storage="c:\users\razaaahm\desktop\project_qa\cybermart\bin\debug\cybermart.dll" id="e7eced97-b74e-48d5-a477-5828a3ea8e77">
+      <Execution id="61e0ac7a-bedb-43bf-9bef-da963579b295" />
+      <TestMethod codeBase="C:\Users\razaaahm\Desktop\project_qa\CyberMart\bin\Debug\CyberMart.dll" adapterTypeName="executor://mstestadapter/v2" className="CyberMart.TestClass" name="Contact" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="68657ab4-6f2c-4fe3-b3de-a8dca129a8f1" executionId="badf60aa-0a67-4267-98f4-f34f2f65ea7b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2983da59-25cc-4959-9cd5-b78eba57c267" executionId="a211d1bd-7deb-4cf5-aa52-982641efacf1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="042c06bb-0020-4e7c-9814-bb488a9ee772" executionId="6d9b37e7-fa9c-437a-b34b-a49fe6e5b7ee" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d6607d2-7388-4968-a489-8f13be8ce7a8" executionId="fa0cb860-4025-4a12-bd34-35fbdba4f1e1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e7eced97-b74e-48d5-a477-5828a3ea8e77" executionId="61e0ac7a-bedb-43bf-9bef-da963579b295" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68c9a03f-4267-4f54-8a3b-72977d8dde13" executionId="afd1930e-595e-4343-81ef-6d0fa82363b9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="6" executed="6" passed="6" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>

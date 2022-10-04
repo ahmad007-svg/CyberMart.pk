@@ -35,7 +35,9 @@ namespace CyberMart
         public void SignupMethod(string fnamee, string lnamee, string emailll, string passs, string passs1)
         {
             IWebElement click = driver.FindElement(myAccountt);
+            Program.log.Info("click the my account button");
             click.Click();
+            Program.log.Info("the clike link is" + myAccountt);
             findElement(start).Click();
             findElement(fname).SendKeys(fnamee);
             findElement(lname).SendKeys(lnamee);
